@@ -1,20 +1,19 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+> Made via Google AI Studio
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1NhNgCC4HQBhhtP0EArii6coN8ahhZmUG
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+# Test your Quant knowledge and skills by solving problems frequently asked in job interviews at companies such as SIG, Citadel, Jane Street and others
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Over 1200 problems divided into categories
+- pure math
+- finance
+- statistics
+- probability
+- brainteasers
+
+> The problems were extracted from raw HTML pages in the data/ directory; the pages were taken from the channel https://t.me/max_hft ([1](https://t.me/max_hft/308), [2](https://t.me/max_hft/313), [3](https://t.me/max_hft/323))
+
+
+
+## AI-Integrated
+- AI-assistant chat for in-app problem help and explanations 
+- AI-visualization to see the problem visually
