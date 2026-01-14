@@ -1,0 +1,8 @@
+{
+  "name": "QQ Pro",
+  "description": "A high-end quantitative finance quiz platform with AI-powered explanations and Nano Banana Pro visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
